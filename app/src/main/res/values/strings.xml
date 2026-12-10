@@ -1,0 +1,3 @@
+<resources>
+    <string name="a11y_desc">Reads the usage-limit reset time shown in the Claude app and, once the limit ends, opens the latest chat and sends your saved message. When you ask it to, it also draws a see-through layer over your lock screen to record your pattern swipe, and later replays that swipe to unlock the phone.</string>
+</resources>
